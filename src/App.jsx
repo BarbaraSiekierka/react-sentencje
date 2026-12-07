@@ -1,6 +1,7 @@
 import ListaSentencji from './ListaSentencji.jsx'; 
 import Formularz from './Formularz.jsx';  
-import { useEffect, useState } from 'react';  
+import { useEffect, useState } from 'react';
+import SentencjaChwili from './SentencjaChwili.jsx';  
 
 function App() {
   
@@ -36,6 +37,7 @@ function App() {
   return ( 
     <main> 
       <h1>Sentencje</h1>
+      <SentencjaChwili lista={lista} /> 
       <Formularz onDodaj={dodaj} />
       {status === 'wczytywanie' && <p>Wczytywanie…</p>} 
       {status === 'blad' && <p className="blad">Nie udało się wczytać sentencji.</p>} 
